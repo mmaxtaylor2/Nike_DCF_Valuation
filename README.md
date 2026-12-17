@@ -3,6 +3,13 @@
 ## Business Question
 Is Nike’s current market valuation justified under normalized growth, margin recovery, and cost-of-capital assumptions, or does the stock price embed overly optimistic expectations about long-term performance?
 
+## Results at a Glance
+
+![Valuation football field](assets/football_field.svg)
+
+- The DCF implies about **$86.64 per share**, roughly 51% above the $57.34 price used in the model
+- Trading comps bracket the current price: **$54–$73** on EV/Revenue and **$44–$59** on EV/EBITDA
+
 ## Overview
 This project builds a full discounted cash flow (DCF) valuation for Nike to estimate intrinsic equity value and evaluate valuation sensitivity to key assumptions. The model is structured to mirror how valuation work is performed in capital markets, FP&A, and corporate finance roles, with clear separation between historical data, assumptions, operating forecasts, and valuation outputs.
 
