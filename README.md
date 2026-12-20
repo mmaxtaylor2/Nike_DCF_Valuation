@@ -1,8 +1,6 @@
 # Nike DCF Valuation
 
-**Skills:** Excel · DCF valuation · WACC · trading comps · football field · sensitivity tables
-
-**Keywords:** DCF valuation · Comparable company analysis · Financial modeling · WACC · Equity research
+**Skills:** Excel · DCF valuation · WACC · comparable company analysis · football field · sensitivity tables · financial modeling · equity research
 
 I wanted to know whether Nike's share price after its sell-off made sense if margins recover to normal levels. I built a full DCF in Excel and checked it against trading multiples for Adidas, Lululemon, Puma and Under Armour.
 
